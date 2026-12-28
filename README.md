@@ -14,4 +14,4 @@ Accuracy alone does not show how many malignant samples the model missed. A usef
 
 Keep the CSV beside the notebook. Install the dependencies with `python -m pip install jupyter pandas numpy matplotlib scikit-learn`, then run `jupyter notebook svm_breast_cancer_prediction.ipynb` from the repository directory and execute the cells in order.
 
-Part of my [Ostad data science coursework](https://github.com/fardiiin/ostad-ds-32).
+Part of my [Ostad data science coursework](https://github.com/fxrdin/ostad-ds-32).
